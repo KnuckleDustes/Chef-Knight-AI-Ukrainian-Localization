@@ -1,0 +1,1483 @@
+[
+  {
+    "name": "Dungeon_en",
+    "path_id": 3543442191707917495,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 373887543001088,
+        "source": "Ingredients Collected",
+        "translation": "Зібрано інгредієнтів"
+      },
+      {
+        "id": 379561425485824,
+        "source": "New Biome Unlocked!",
+        "translation": "Відкрито новий біом!"
+      }
+    ]
+  },
+  {
+    "name": "Enemies_en",
+    "path_id": -5316059888277493704,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 24028350417981440,
+        "source": "Tobatos",
+        "translation": "Томатокрили"
+      },
+      {
+        "id": 24029783536160768,
+        "source": "Skeletuna",
+        "translation": "Скелетунець"
+      },
+      {
+        "id": 24028617830027264,
+        "source": "Spider Eggs",
+        "translation": "Павучі яйця"
+      },
+      {
+        "id": 235088445440,
+        "source": "Funguys",
+        "translation": "Грибаки"
+      },
+      {
+        "id": 24031553586974720,
+        "source": "Cockat-rice",
+        "translation": "Півнерис"
+      },
+      {
+        "id": 24031805001945088,
+        "source": "Ghost Peppers",
+        "translation": "Примарні перці"
+      },
+      {
+        "id": 24031909796630528,
+        "source": "Salaminders",
+        "translation": "Саламіндри"
+      },
+      {
+        "id": 24031958396030976,
+        "source": "Potatrolls",
+        "translation": "Картоплетролі"
+      },
+      {
+        "id": 24032025370677248,
+        "source": "Cockat-wheat",
+        "translation": "Півнежито"
+      },
+      {
+        "id": 24033520384200704,
+        "source": "Crab Apples",
+        "translation": "Крабові яблука"
+      },
+      {
+        "id": 24033601439125504,
+        "source": "Mimilks",
+        "translation": "Мімолоки"
+      },
+      {
+        "id": 24033633215172608,
+        "source": "Sugar Clump Fairies",
+        "translation": "Феї цукрових грудок"
+      }
+    ]
+  },
+  {
+    "name": "Generic_en",
+    "path_id": -1218818943380513380,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 4797485056,
+        "source": "OK",
+        "translation": "OK"
+      },
+      {
+        "id": 60426539008,
+        "source": "Accept",
+        "translation": "Прийняти"
+      },
+      {
+        "id": 73768620032,
+        "source": "Continue",
+        "translation": "Продовжити"
+      },
+      {
+        "id": 97755844608,
+        "source": "Back",
+        "translation": "Назад"
+      },
+      {
+        "id": 178261315584,
+        "source": "Return",
+        "translation": "Повернутися"
+      },
+      {
+        "id": 373411745349632,
+        "source": "Pause",
+        "translation": "Пауза"
+      },
+      {
+        "id": 678179160178688,
+        "source": "Unlocked!",
+        "translation": "Відкрито!"
+      },
+      {
+        "id": 685049224609792,
+        "source": "Yes",
+        "translation": "Так"
+      },
+      {
+        "id": 685068384190464,
+        "source": "No",
+        "translation": "Ні"
+      }
+    ]
+  },
+  {
+    "name": "Kitchen_en",
+    "path_id": 8282486671496262931,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 16878381813760,
+        "source": "Skill Tree",
+        "translation": "Дерево навичок"
+      },
+      {
+        "id": 16939308273664,
+        "source": "Upgrade Skill",
+        "translation": "Поліпшити навичку"
+      },
+      {
+        "id": 17017292967936,
+        "source": "Zoom In / Out",
+        "translation": "Наблизити / віддалити"
+      },
+      {
+        "id": 17071017807872,
+        "source": "Drag To Move",
+        "translation": "Тягніть, щоб рухати"
+      },
+      {
+        "id": 17250164920320,
+        "source": "Fungal Foyer",
+        "translation": "Грибний вестибюль"
+      },
+      {
+        "id": 360652752273408,
+        "source": "Carry Capacity Reached!",
+        "translation": "Досягнуто ліміт перенесення!"
+      },
+      {
+        "id": 5829656736415744,
+        "source": "Level",
+        "translation": "Рівень"
+      },
+      {
+        "id": 5833012221558784,
+        "source": "Biome Selection",
+        "translation": "Вибір біому"
+      },
+      {
+        "id": 5832776803663872,
+        "source": "Seafood Sewers",
+        "translation": "Морські каналізації"
+      },
+      {
+        "id": 5832779634819072,
+        "source": "Juicy Jungle",
+        "translation": "Соковиті джунглі"
+      },
+      {
+        "id": 5832781316734976,
+        "source": "Candy Caverns",
+        "translation": "Цукеркові печери"
+      },
+      {
+        "id": 24627616165384192,
+        "source": "Recipes",
+        "translation": "Рецепти"
+      },
+      {
+        "id": 29368895755505664,
+        "source": "Beastiary",
+        "translation": "Бестіарій"
+      }
+    ]
+  },
+  {
+    "name": "Main Menu_en",
+    "path_id": 7094309262112121636,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 9238956199936,
+        "source": "New Game",
+        "translation": "Нова гра"
+      },
+      {
+        "id": 9347555119104,
+        "source": "Settings",
+        "translation": "Налаштування"
+      },
+      {
+        "id": 9380283273216,
+        "source": "Exit Game",
+        "translation": "Вийти з гри"
+      },
+      {
+        "id": 9421299372032,
+        "source": "Wishlist On Steam",
+        "translation": "Додати в бажане Steam"
+      },
+      {
+        "id": 9470024601600,
+        "source": "Delete Save",
+        "translation": "Видалити збереження"
+      },
+      {
+        "id": 14012011237376,
+        "source": "This operation deletes the save file, and all progress will be reset.\nAre you sure?",
+        "translation": "Ця дія видалить файл збереження, і весь прогрес буде скинуто.\nВи впевнені?"
+      }
+    ]
+  },
+  {
+    "name": "Recipes_en",
+    "path_id": 1649843844322365413,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 9406758912,
+        "source": "Mushroom Soup",
+        "translation": "Грибний суп"
+      },
+      {
+        "id": 28331458560,
+        "source": "Shroom-kebab",
+        "translation": "Гриб-кебаб"
+      },
+      {
+        "id": 37626036224,
+        "source": "Orcish Omelette",
+        "translation": "Орчий омлет"
+      },
+      {
+        "id": 45448413184,
+        "source": "Dungeon Quiche",
+        "translation": "Підземельний кіш"
+      },
+      {
+        "id": 56986943488,
+        "source": "Grilled Skeletuna",
+        "translation": "Смажений скелетунець"
+      },
+      {
+        "id": 66717728768,
+        "source": "Cockat-rice Sushi",
+        "translation": "Суші з курорисом"
+      },
+      {
+        "id": 16167587061239808,
+        "source": "Elven Fish Cakes",
+        "translation": "Ельфійські рибні котлети"
+      },
+      {
+        "id": 16167587103182848,
+        "source": "Seamonster Paella",
+        "translation": "Паелья з морського чудовиська"
+      },
+      {
+        "id": 16167587103182852,
+        "source": "The King's Special",
+        "translation": "Королівська особлива страва"
+      },
+      {
+        "id": 16167587103182849,
+        "source": "Salaminder Skewer",
+        "translation": "Шашличок із саламіндра"
+      },
+      {
+        "id": 16167587103182850,
+        "source": "Dwarven Dumplings",
+        "translation": "Дворфські пельмені"
+      },
+      {
+        "id": 16167587103182851,
+        "source": "Peasant's Pie",
+        "translation": "Селянський пиріг"
+      },
+      {
+        "id": 16167587103182853,
+        "source": "Magi-Caramel Candy",
+        "translation": "Магічний ірис"
+      },
+      {
+        "id": 16167587103182854,
+        "source": "Gnomish Ice Cream",
+        "translation": "Гномське морозиво"
+      },
+      {
+        "id": 16167587103182855,
+        "source": "Candied Crab-Apple",
+        "translation": "Зацукроване крабове яблуко"
+      },
+      {
+        "id": 16167587103182856,
+        "source": "Mom's Apple Pie",
+        "translation": "Мамин яблучний пиріг"
+      }
+    ]
+  },
+  {
+    "name": "Resources_en",
+    "path_id": 3511706372762187913,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 217960402944,
+        "source": "Gold",
+        "translation": "Золото"
+      },
+      {
+        "id": 416732663808,
+        "source": "Gems",
+        "translation": "Самоцвіти"
+      },
+      {
+        "id": 464300265472,
+        "source": "Taskrystal",
+        "translation": "Квестал"
+      },
+      {
+        "id": 696748593152,
+        "source": "Mild Spice",
+        "translation": "М'яка спеція"
+      },
+      {
+        "id": 1357410193408,
+        "source": "Rare Spice",
+        "translation": "Рідкісна спеція"
+      },
+      {
+        "id": 1377161170944,
+        "source": "Cinnamon",
+        "translation": "Кориця"
+      }
+    ]
+  },
+  {
+    "name": "Settings_en",
+    "path_id": 8386685409509209562,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 667201605459968,
+        "source": "Screen Shake Intensity",
+        "translation": "Інтенсивність трясіння екрана"
+      },
+      {
+        "id": 667250259386368,
+        "source": "End Level",
+        "translation": "Завершити рівень"
+      },
+      {
+        "id": 667327438774272,
+        "source": "Main Menu",
+        "translation": "Головне меню"
+      },
+      {
+        "id": 667354563338240,
+        "source": "Language",
+        "translation": "Мова"
+      },
+      {
+        "id": 667424121675776,
+        "source": "Damage Numbers",
+        "translation": "Числа шкоди"
+      },
+      {
+        "id": 667472893042688,
+        "source": "Confine Cursor",
+        "translation": "Обмежити курсор"
+      },
+      {
+        "id": 667519030386688,
+        "source": "General",
+        "translation": "Загальні"
+      },
+      {
+        "id": 667643269865472,
+        "source": "Credits",
+        "translation": "Титри"
+      },
+      {
+        "id": 667671090683904,
+        "source": "Reset to Default",
+        "translation": "Скинути до стандартних"
+      },
+      {
+        "id": 667751550017536,
+        "source": "Fullscreen",
+        "translation": "На весь екран"
+      },
+      {
+        "id": 667797494423552,
+        "source": "Borderless Fullscreen",
+        "translation": "Безрамковий повний екран"
+      },
+      {
+        "id": 667806805778432,
+        "source": "Maximized Window",
+        "translation": "Розгорнуте вікно"
+      },
+      {
+        "id": 667944915820544,
+        "source": "Windowed",
+        "translation": "У вікні"
+      },
+      {
+        "id": 668356473511936,
+        "source": "Resolution",
+        "translation": "Роздільність"
+      },
+      {
+        "id": 668471720402944,
+        "source": "Master Volume",
+        "translation": "Загальна гучність"
+      },
+      {
+        "id": 668504603746304,
+        "source": "SFX Volume",
+        "translation": "Гучність ефектів"
+      },
+      {
+        "id": 668538925735936,
+        "source": "Music Volume",
+        "translation": "Гучність музики"
+      },
+      {
+        "id": 2509882462633984,
+        "source": "VSync",
+        "translation": "VSync"
+      },
+      {
+        "id": 2509958513754112,
+        "source": "Framerate Limit",
+        "translation": "Ліміт частоти кадрів"
+      },
+      {
+        "id": 27617771012739072,
+        "source": "\"Mouse only\" (move to cursor)",
+        "translation": "\"Лише миша\" (рух до курсора)"
+      },
+      {
+        "id": 27617810846044160,
+        "source": "\"Keyboard / Left Stick only\" (aim in movement direction)",
+        "translation": "\"Клавіатура / лівий стік\" (цілитися в напрямку руху)"
+      },
+      {
+        "id": 27621104402288640,
+        "source": "Optional Input Modes",
+        "translation": "Додаткові режими керування"
+      }
+    ]
+  },
+  {
+    "name": "Skill Descriptions_en",
+    "path_id": -5956594025781831259,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 500092764160,
+        "source": "Increases Base Damage by {value}",
+        "translation": "Збільшує базову шкоду на {value}"
+      },
+      {
+        "id": 938544332800,
+        "source": "Adds {value} seconds to the Timer",
+        "translation": "Додає {value} с до таймера"
+      },
+      {
+        "id": 1136041525248,
+        "source": "Increases Attack Damage by {value:percent()}",
+        "translation": "Збільшує шкоду атаки на {value:percent()}"
+      },
+      {
+        "id": 1553429299200,
+        "source": "Increases Attack Speed by {value:percent()}",
+        "translation": "Збільшує швидкість атаки на {value:percent()}"
+      },
+      {
+        "id": 1687647027200,
+        "source": "Increases Attack Cone Range by {value:percent()}",
+        "translation": "Збільшує дальність конуса атаки на {value:percent()}"
+      },
+      {
+        "id": 1805154648064,
+        "source": "Increases your Movement Speed by {value:percent()}",
+        "translation": "Збільшує вашу швидкість руху на {value:percent()}"
+      },
+      {
+        "id": 2175360696320,
+        "source": "Unlocks the Schnitzel Hammer, which is thrown at random enemies for massive area damage!\nThe hammer is initially thrown every 3 seconds, dealing 200% base damage at a 2m radius.",
+        "translation": "Відкриває Шніцель-молот, який летить у випадкових ворогів і завдає величезної шкоди по області!\nСпершу молот кидається кожні 3 секунди, завдаючи 200% базової шкоди в радіусі 2 м."
+      },
+      {
+        "id": 2361382273024,
+        "source": "Increases Hammer Damage by an additional {value:percent()} of Base Damage",
+        "translation": "Додає до шкоди молота ще {value:percent()} від базової шкоди"
+      },
+      {
+        "id": 2486477389824,
+        "source": "Increases Hammer Throw Rate by {value:percent()}",
+        "translation": "Збільшує частоту кидків молота на {value:percent()}"
+      },
+      {
+        "id": 2816921436160,
+        "source": "{value} more enemies are spawned at the start of the level",
+        "translation": "На початку рівня з'являється ще {value} ворогів"
+      },
+      {
+        "id": 3160351047680,
+        "source": "Enemies now respawn",
+        "translation": "Вороги тепер відроджуються"
+      },
+      {
+        "id": 3774929829888,
+        "source": "Increases Attack Cone Width by {value:percent()}",
+        "translation": "Збільшує ширину конуса атаки на {value:percent()}"
+      },
+      {
+        "id": 3873210761216,
+        "source": "Increases cooking speed by {value:percent()}",
+        "translation": "Збільшує швидкість готування на {value:percent()}"
+      },
+      {
+        "id": 4016215556096,
+        "source": "Increases selling speed by {value:percent()}",
+        "translation": "Збільшує швидкість продажу на {value:percent()}"
+      },
+      {
+        "id": 4117411528704,
+        "source": "Increases the speed at which you pick up dishes by {value:percent()}",
+        "translation": "Збільшує швидкість підбирання страв на {value:percent()}"
+      },
+      {
+        "id": 4401894391808,
+        "source": "Increases Hammer AoE radius by {value:percent()}",
+        "translation": "Збільшує радіус області дії молота на {value:percent()}"
+      },
+      {
+        "id": 4501894391808,
+        "source": "Gives the hammer a +{value:percent()} chance to bounce to another enemy on impact",
+        "translation": "Дає молоту +{value:percent()} шансу відскочити до іншого ворога при ударі"
+      },
+      {
+        "id": 4983061348352,
+        "source": "Increases your Pick Up Range by {value:percent()}",
+        "translation": "Збільшує вашу дальність підбирання на {value:percent()}"
+      },
+      {
+        "id": 5572763713536,
+        "source": "Reduces the amount of time between enemy waves by {value}s",
+        "translation": "Скорочує час між хвилями ворогів на {value} с"
+      },
+      {
+        "id": 5745250271232,
+        "source": "Enemies drop {value:percent()} more ingredients",
+        "translation": "Вороги скидають на {value:percent()} більше інгредієнтів"
+      },
+      {
+        "id": 5862174883840,
+        "source": "Your attacks have a 10% chance to unleash a chain lightning that bounces between enemies!",
+        "translation": "Ваші атаки мають 10% шанс випустити ланцюгову блискавку, що перескакує між ворогами!"
+      },
+      {
+        "id": 6069918760960,
+        "source": "Increases the chance to proc a chain lightning by {value:percent()}",
+        "translation": "Збільшує шанс спрацювання ланцюгової блискавки на {value:percent()}"
+      },
+      {
+        "id": 6148973002752,
+        "source": "Your chain lightnings bounce to {value} additional enemy",
+        "translation": "Ваші ланцюгові блискавки перескакують ще на {value} ворога"
+      },
+      {
+        "id": 6231852449792,
+        "source": "Increases chain lightning damage by {value:percent()}",
+        "translation": "Збільшує шкоду ланцюгової блискавки на {value:percent()}"
+      },
+      {
+        "id": 6491924463616,
+        "source": "Increases the speed at which you deposit ingredients by {value:percent()}",
+        "translation": "Збільшує швидкість внесення інгредієнтів на {value:percent()}"
+      },
+      {
+        "id": 6567027671040,
+        "source": "Increases the speed at which you place dishes by {value:percent()}",
+        "translation": "Збільшує швидкість викладання страв на {value:percent()}"
+      },
+      {
+        "id": 7299553974358016,
+        "source": "Unlock the Rolling Pin!\nActivate by pressing LMB/RT.\nThrows a rolling pin that damages all enemies in its path!",
+        "translation": "Відкриває Качалку!\nАктивуйте натисканням ЛКМ/RT.\nКидає качалку, що шкодить усім ворогам на своєму шляху!"
+      },
+      {
+        "id": 7569020142817280,
+        "source": "Increases selling value by {value:percent()}",
+        "translation": "Збільшує ціну продажу на {value:percent()}"
+      },
+      {
+        "id": 7668308613074944,
+        "source": "Increases Rolling Pin Damage by {value:percent()}",
+        "translation": "Збільшує шкоду Качалки на {value:percent()}"
+      },
+      {
+        "id": 7668775590105088,
+        "source": "Decreases the Rolling Pin's Cooldown by {value} seconds",
+        "translation": "Скорочує перезарядку Качалки на {value} с"
+      },
+      {
+        "id": 7668835216330752,
+        "source": "Increases the Rolling Pin's Speed by {value:percent()} ",
+        "translation": "Збільшує швидкість Качалки на {value:percent()} "
+      },
+      {
+        "id": 7668877092261888,
+        "source": "Increases the Rolling Pin's Size by {value:percent()}",
+        "translation": "Збільшує розмір Качалки на {value:percent()}"
+      },
+      {
+        "id": 7668917089144832,
+        "source": "Increases the Rolling Pin's Duration by {value} seconds",
+        "translation": "Збільшує тривалість Качалки на {value} с"
+      },
+      {
+        "id": 7668938563981312,
+        "source": "The Rolling Pin can now bounce {value} more time(s)",
+        "translation": "Качалка тепер може відскочити ще {value} раз(ів)"
+      },
+      {
+        "id": 9766341173645312,
+        "source": "Increases the max amount of spice bags that can exist simultaneously by +{value}",
+        "translation": "Збільшує максимальну кількість одночасних мішечків зі спеціями на +{value}"
+      },
+      {
+        "id": 9766473009008640,
+        "source": "Reduces spice bag spawn interval by {value} seconds",
+        "translation": "Скорочує інтервал появи мішечків зі спеціями на {value} с"
+      },
+      {
+        "id": 9766476263788544,
+        "source": "Increases the amount of spice dropped per spice bag by {value}",
+        "translation": "Збільшує кількість спецій з кожного мішечка на {value}"
+      },
+      {
+        "id": 9766477505302528,
+        "source": "Adds +{value} seconds to the timer whenever you pick up a spice bag",
+        "translation": "Додає +{value} с до таймера щоразу, коли ви підбираєте мішечок зі спеціями"
+      },
+      {
+        "id": 9777010681909248,
+        "source": "Increases the amount of spice bags spawned when you enter a floor by {value} ",
+        "translation": "Збільшує кількість мішечків зі спеціями при вході на поверх на {value} "
+      },
+      {
+        "id": 10182518056226816,
+        "source": "Adds a +{value:percent()} chance to instantly spawn an enemy when another enemy dies",
+        "translation": "Додає +{value:percent()} шансу миттєво створити ворога після смерті іншого ворога"
+      },
+      {
+        "id": 10187726027034624,
+        "source": "Open the door to the next floor {value:percent()} faster",
+        "translation": "Відчиняйте двері на наступний поверх на {value:percent()} швидше"
+      },
+      {
+        "id": 16091000000000001,
+        "source": "Increases the amount of enemies spawned at the start of each floor by +{value:percent()}",
+        "translation": "Збільшує кількість ворогів на початку кожного поверху на +{value:percent()}"
+      },
+      {
+        "id": 11643328355962880,
+        "source": "Adds +{value} seconds to the timer whenever you open the door",
+        "translation": "Додає +{value} с до таймера щоразу, коли ви відчиняєте двері"
+      },
+      {
+        "id": 14125248880906240,
+        "source": "Adds a +{value:percent()} chance to spawn an additional Treasure Chest each floor!",
+        "translation": "Додає +{value:percent()} шансу створити додаткову скриню зі скарбами на кожному поверсі!"
+      },
+      {
+        "id": 14134252176740352,
+        "source": "Increases the amount of gems dropped per chest by {value:percent()}",
+        "translation": "Збільшує кількість самоцвітів зі скрині на {value:percent()}"
+      },
+      {
+        "id": 14204056191438848,
+        "source": "In Biome 1, increase enemy spawn amounts by {value:percent()}",
+        "translation": "У біомі 1 збільшує кількість ворогів на {value:percent()}"
+      },
+      {
+        "id": 14204073920761856,
+        "source": "In Biome 2, increase enemy spawn amounts by {value:percent()}",
+        "translation": "У біомі 2 збільшує кількість ворогів на {value:percent()}"
+      },
+      {
+        "id": 14204086885355520,
+        "source": "In Biome 3, increase enemy spawn amounts by {value:percent()}",
+        "translation": "У біомі 3 збільшує кількість ворогів на {value:percent()}"
+      },
+      {
+        "id": 14204097543081984,
+        "source": "In Biome 4, increase enemy spawn amounts by {value:percent()}",
+        "translation": "У біомі 4 збільшує кількість ворогів на {value:percent()}"
+      },
+      {
+        "id": 14902000000000000,
+        "source": "Gain +{value} damage whenever you open a door",
+        "translation": "Отримуйте +{value} шкоди щоразу, коли відчиняєте двері"
+      },
+      {
+        "id": 14902000000000004,
+        "source": "Gain Adrenaline Boost whenever you break a Treasure Chest\n(Adrenaline lasts for a few seconds and increases your movement speed)",
+        "translation": "Отримуйте Приплив адреналіну щоразу, коли розбиваєте скриню зі скарбами\n(Адреналін триває кілька секунд і збільшує швидкість руху)"
+      },
+      {
+        "id": 14902000000000005,
+        "source": "Increases attack speed during Adrenaline Boost by {value:percent()}",
+        "translation": "Збільшує швидкість атаки під час Припливу адреналіну на {value:percent()}"
+      },
+      {
+        "id": 14902000000000006,
+        "source": "Gain Adrenaline Boost whenever you enter a new floor",
+        "translation": "Отримуйте Приплив адреналіну щоразу, коли входите на новий поверх"
+      },
+      {
+        "id": 14902000000000007,
+        "source": "Increases your movement speed during Adrenaline Boost by an additional {value:percent()}",
+        "translation": "Додатково збільшує вашу швидкість руху під час Припливу адреналіну на {value:percent()}"
+      },
+      {
+        "id": 14902000000000008,
+        "source": "Increases basic attack range during Adrenaline Boost by {value:percent()}",
+        "translation": "Збільшує дальність базової атаки під час Припливу адреналіну на {value:percent()}"
+      },
+      {
+        "id": 14902000000000009,
+        "source": "Increases Adrenaline Boost duration by {value} seconds",
+        "translation": "Збільшує тривалість Припливу адреналіну на {value} с"
+      },
+      {
+        "id": 14902000000000011,
+        "source": "Gain Adrenaline Boost whenever you pick up a Spice Bag\n(Adrenaline lasts for a few seconds and increases your movement speed)",
+        "translation": "Отримуйте Приплив адреналіну щоразу, коли підбираєте мішечок зі спеціями\n(Адреналін триває кілька секунд і збільшує швидкість руху)"
+      },
+      {
+        "id": 14902000000000012,
+        "source": "Gain Adrenaline Boost whenever you open a door",
+        "translation": "Отримуйте Приплив адреналіну щоразу, коли відчиняєте двері"
+      },
+      {
+        "id": 14902000000000014,
+        "source": "Gain Adrenaline Boost whenever you throw the Rolling Pin",
+        "translation": "Отримуйте Приплив адреналіну щоразу, коли кидаєте Качалку"
+      },
+      {
+        "id": 16000535537192960,
+        "source": "Increases your health by {value}",
+        "translation": "Збільшує ваше здоров'я на {value}"
+      },
+      {
+        "id": 16011000000000000,
+        "source": "Increases seasoning speed by {value:percent()}",
+        "translation": "Збільшує швидкість приправляння на {value:percent()}"
+      },
+      {
+        "id": 16011000000000001,
+        "source": "Dishes have a {value:percent()} chance to become Super Seasoned!",
+        "translation": "Страви мають {value:percent()} шанс стати суперприправленими!"
+      },
+      {
+        "id": 16011000000000004,
+        "source": "Unlock the Seasoning Station!\nSpice Bags now spawn throughout the dungeon.\nPick them up to get Spices, which you can then use to TRIPLE a dish's worth!",
+        "translation": "Відкриває станцію приправ!\nМішечки зі спеціями тепер з'являються по всьому підземеллю.\nПідбирайте їх, щоб отримувати спеції, якими можна ПОТРОЇТИ вартість страви!"
+      },
+      {
+        "id": 16295129550229504,
+        "source": "Gain +{value} damage for every 10 enemies killed",
+        "translation": "Отримуйте +{value} шкоди за кожні 10 убитих ворогів"
+      },
+      {
+        "id": 17013000000000000,
+        "source": "Increases the Crit Chance of your throwing knives by +{value:percent()}",
+        "translation": "Збільшує шанс криту ваших метальних ножів на +{value:percent()}"
+      },
+      {
+        "id": 17013000000000001,
+        "source": "Increases the Crit Damage of your throwing knives by +{value:percent()}",
+        "translation": "Збільшує критичну шкоду ваших метальних ножів на +{value:percent()}"
+      },
+      {
+        "id": 19521369333633024,
+        "source": "Unlocks the Spinning Spatulas!\n(Activate by pressing RMB/LT)\nBy drawing upon ancient culinary martial arts, and glueing 2 spatulas to the ends of a stick, you can unleash their power upon your enemies!",
+        "translation": "Відкриває Обертові лопатки!\n(Активуйте натисканням ПКМ/LT)\nСпираючись на давні кулінарні бойові мистецтва і приклеївши 2 лопатки до кінців палиці, ви можете обрушити їхню силу на ворогів!"
+      },
+      {
+        "id": 19527407520780288,
+        "source": "Increases the Spatulas' Damage by {value:percent()}",
+        "translation": "Збільшує шкоду Лопаток на {value:percent()}"
+      },
+      {
+        "id": 19527608411164672,
+        "source": "Increases the Spatulas' Attack Radius by {value:percent()}",
+        "translation": "Збільшує радіус атаки Лопаток на {value:percent()}"
+      },
+      {
+        "id": 19527674916048896,
+        "source": "Killing an enemy with the Spatulas increases their duration by {value} seconds",
+        "translation": "Убивство ворога Лопатками збільшує їхню тривалість на {value} с"
+      },
+      {
+        "id": 23004000000000000,
+        "source": "By harnessing the power of the winds, The Spatulas now create a vacuum that pulls nearby enemies towards you",
+        "translation": "Опановуючи силу вітрів, Лопатки тепер створюють вакуум, що притягує найближчих ворогів до вас"
+      },
+      {
+        "id": 19555033278910464,
+        "source": "Your chain lightning gains a +{value:percent()} chance to become PURPLE LIGHTNING",
+        "translation": "Ваша ланцюгова блискавка отримує +{value:percent()} шансу стати ФІОЛЕТОВОЮ БЛИСКАВКОЮ"
+      },
+      {
+        "id": 19555158814429184,
+        "source": "Increases PURPLE LIGHTNING's damage multiplier by +{value:percent()}",
+        "translation": "Збільшує множник шкоди ФІОЛЕТОВОЇ БЛИСКАВКИ на +{value:percent()}"
+      },
+      {
+        "id": 19555245145788416,
+        "source": "Your PURPLE LIGHTNING bounces {value} more time(s)",
+        "translation": "Ваша ФІОЛЕТОВА БЛИСКАВКА відскакує ще {value} раз(ів)"
+      },
+      {
+        "id": 19677051085197312,
+        "source": "Increases the working speed of your cooking assistant by {value:percent()} (by giving them dental insurance)",
+        "translation": "Збільшує швидкість роботи помічника з готування на {value:percent()} (завдяки стоматологічному страхуванню)"
+      },
+      {
+        "id": 19677170337648640,
+        "source": "The Rolling Pin now speeds up whenever it bounces",
+        "translation": "Качалка тепер прискорюється після кожного відскоку"
+      },
+      {
+        "id": 24395261530066944,
+        "source": "Increases the working speed of your seasoning assistant by {value:percent()} (by giving them dental insurance)",
+        "translation": "Збільшує швидкість роботи помічника з приправ на {value:percent()} (завдяки стоматологічному страхуванню)"
+      },
+      {
+        "id": 25002000000000000,
+        "source": "Unlock Treasure Chests!\nTreasure Chests can now spawn at the start of each floor, and drop gems when broken",
+        "translation": "Відкриває скрині зі скарбами!\nСкрині зі скарбами тепер можуть з'являтися на початку кожного поверху й скидати самоцвіти, коли їх розбити"
+      },
+      {
+        "id": 25002000000000001,
+        "source": "Hire a little kitchen helper that AUTOMATICALLY throws seasoned dishes to the shop",
+        "translation": "Найміть маленького кухонного помічника, який АВТОМАТИЧНО кидає приправлені страви до крамниці"
+      },
+      {
+        "id": 25002000000000002,
+        "source": "Hire a little kitchen helper that AUTOMATICALLY throws cooked dishes",
+        "translation": "Найміть маленького кухонного помічника, який АВТОМАТИЧНО кидає готові страви"
+      },
+      {
+        "id": 26002000000000000,
+        "source": "Picking up a Spice Bag instantly throw knives at every enemy within +{value} meters",
+        "translation": "Підбирання мішечка зі спеціями миттєво кидає ножі в кожного ворога в радіусі +{value} м"
+      },
+      {
+        "id": 26002000000000001,
+        "source": "Knives thrown by Spice Bags always critically hit",
+        "translation": "Ножі, кинуті мішечками зі спеціями, завжди завдають критичного удару"
+      },
+      {
+        "id": 30002000000000000,
+        "source": "Picking up a Spice Bag reduces the Rolling Pin's cooldown by {value} second",
+        "translation": "Підбирання мішечка зі спеціями скорочує перезарядку Качалки на {value} с"
+      },
+      {
+        "id": 30002000000000001,
+        "source": "Picking up a Spice Bag reduces the Spinning Spatulas' cooldown by {value} second",
+        "translation": "Підбирання мішечка зі спеціями скорочує перезарядку Обертових лопаток на {value} с"
+      },
+      {
+        "id": 27231062160822272,
+        "source": "Increases your movement speed by +{value:percent()} while the Spatulas are active",
+        "translation": "Збільшує вашу швидкість руху на +{value:percent()}, поки Лопатки активні"
+      },
+      {
+        "id": 27233527828566016,
+        "source": "Killing an enemy with the Spatulas increases their size by {value:percent()}",
+        "translation": "Убивство ворога Лопатками збільшує їхній розмір на {value:percent()}"
+      },
+      {
+        "id": 29352021613334528,
+        "source": "Enemies drop an additional {value:percent()} more ingredients per floor",
+        "translation": "Вороги додатково скидають на {value:percent()} більше інгредієнтів за поверх"
+      }
+    ]
+  },
+  {
+    "name": "Skill Titles_en",
+    "path_id": -7374889911836074587,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 500092764160,
+        "source": "Base Damage",
+        "translation": "Базова шкода"
+      },
+      {
+        "id": 938544332800,
+        "source": "Run Timer",
+        "translation": "Таймер забігу"
+      },
+      {
+        "id": 1136041525248,
+        "source": "Attack Damage Multiplier",
+        "translation": "Множник шкоди атаки"
+      },
+      {
+        "id": 1553429299200,
+        "source": "Attack Speed",
+        "translation": "Швидкість атаки"
+      },
+      {
+        "id": 1687647027200,
+        "source": "Attack Range",
+        "translation": "Дальність атаки"
+      },
+      {
+        "id": 1805154648064,
+        "source": "Movement Speed",
+        "translation": "Швидкість руху"
+      },
+      {
+        "id": 2175360696320,
+        "source": "Schnitzel Hammer",
+        "translation": "Шніцель-молот"
+      },
+      {
+        "id": 2361382273024,
+        "source": "Hammer Damage",
+        "translation": "Шкода молота"
+      },
+      {
+        "id": 2486477389824,
+        "source": "Hammer Fire Rate",
+        "translation": "Частота кидків молота"
+      },
+      {
+        "id": 2816921436160,
+        "source": "Additional Enemies at Level Start",
+        "translation": "Додаткові вороги на старті рівня"
+      },
+      {
+        "id": 4983061348352,
+        "source": "Pick Up Range",
+        "translation": "Дальність підбирання"
+      },
+      {
+        "id": 3774929829888,
+        "source": "Attack Width",
+        "translation": "Ширина атаки"
+      },
+      {
+        "id": 4401894391808,
+        "source": "Hammer Area of Effect",
+        "translation": "Область дії молота"
+      },
+      {
+        "id": 4501894391808,
+        "source": "Hammer Bounce Chance",
+        "translation": "Шанс відскоку молота"
+      },
+      {
+        "id": 5862174883840,
+        "source": "Chain Lightning",
+        "translation": "Ланцюгова блискавка"
+      },
+      {
+        "id": 6231852449792,
+        "source": "Chain Lightning Damage",
+        "translation": "Шкода ланцюгової блискавки"
+      },
+      {
+        "id": 6069918760960,
+        "source": "Chain Lightning Chance To Trigger",
+        "translation": "Шанс спрацювання ланцюгової блискавки"
+      },
+      {
+        "id": 6148973002752,
+        "source": "Chain Lightning Arcs",
+        "translation": "Дуги ланцюгової блискавки"
+      },
+      {
+        "id": 3160351047680,
+        "source": "Unlock Enemy Waves",
+        "translation": "Відкрити хвилі ворогів"
+      },
+      {
+        "id": 6567027671040,
+        "source": "Dish Place Speed",
+        "translation": "Швидкість викладання страв"
+      },
+      {
+        "id": 6491924463616,
+        "source": "Ingredient Deposit Speed",
+        "translation": "Швидкість внесення інгредієнтів"
+      },
+      {
+        "id": 5745250271232,
+        "source": "More Ingredient Drops",
+        "translation": "Більше інгредієнтів"
+      },
+      {
+        "id": 5572763713536,
+        "source": "Faster Enemy Waves",
+        "translation": "Швидші хвилі ворогів"
+      },
+      {
+        "id": 3303188070400,
+        "source": "More Foyer Enemies",
+        "translation": "Більше ворогів у вестибюлі"
+      },
+      {
+        "id": 3873210761216,
+        "source": "Cooking Speed",
+        "translation": "Швидкість готування"
+      },
+      {
+        "id": 4016215556096,
+        "source": "Selling Speed",
+        "translation": "Швидкість продажу"
+      },
+      {
+        "id": 4117411528704,
+        "source": "Dish Pickup Speed",
+        "translation": "Швидкість підбирання страв"
+      },
+      {
+        "id": 7281604198731776,
+        "source": "Rolling Pin",
+        "translation": "Качалка"
+      },
+      {
+        "id": 7283527681380352,
+        "source": "Rolling Pin Damage",
+        "translation": "Шкода Качалки"
+      },
+      {
+        "id": 7551327935205376,
+        "source": "Shop Sell Value Multiplier",
+        "translation": "Множник ціни продажу"
+      },
+      {
+        "id": 7649582153011200,
+        "source": "Rolling Pin Cooldown",
+        "translation": "Перезарядка Качалки"
+      },
+      {
+        "id": 7650007421882368,
+        "source": "Rolling Pin Speed",
+        "translation": "Швидкість Качалки"
+      },
+      {
+        "id": 7650190293536768,
+        "source": "Rolling Pin Size",
+        "translation": "Розмір Качалки"
+      },
+      {
+        "id": 7650282710831104,
+        "source": "Rolling Pin Duration",
+        "translation": "Тривалість Качалки"
+      },
+      {
+        "id": 7650484364578816,
+        "source": "Rolling Pin Bounces",
+        "translation": "Відскоки Качалки"
+      },
+      {
+        "id": 9746964130893824,
+        "source": "Unlock Spice Bags",
+        "translation": "Відкрити мішечки зі спеціями"
+      },
+      {
+        "id": 9747278498172928,
+        "source": "Spice Bags Spawn Interval",
+        "translation": "Інтервал появи мішечків зі спеціями"
+      },
+      {
+        "id": 9747502742441984,
+        "source": "More Spice Drops From Bags",
+        "translation": "Більше спецій із мішечків"
+      },
+      {
+        "id": 9747775942627328,
+        "source": "Gain Time on Bag Pickup",
+        "translation": "Час за підбирання мішечка"
+      },
+      {
+        "id": 9759310115049472,
+        "source": "More Spice Bags Per Floor",
+        "translation": "Більше мішечків зі спеціями за поверх"
+      },
+      {
+        "id": 10164815400603648,
+        "source": "Enemy Instant Respawn Chance",
+        "translation": "Шанс миттєвого відродження ворога"
+      },
+      {
+        "id": 10170109014904832,
+        "source": "Floor Completion Speed Multiplier",
+        "translation": "Множник швидкості проходження поверху"
+      },
+      {
+        "id": 16091000000000000,
+        "source": "More Enemies Per Floor",
+        "translation": "Більше ворогів за поверх"
+      },
+      {
+        "id": 11625568758468608,
+        "source": "Gain Time on Door Open",
+        "translation": "Час за відчинення дверей"
+      },
+      {
+        "id": 14107159971827712,
+        "source": "Chest Spawn Chance",
+        "translation": "Шанс появи скрині"
+      },
+      {
+        "id": 14186322913202176,
+        "source": "More Sewer Enemies",
+        "translation": "Більше ворогів у каналізації"
+      },
+      {
+        "id": 14186340554444800,
+        "source": "More Jungle Enemies",
+        "translation": "Більше ворогів у джунглях"
+      },
+      {
+        "id": 14186358304739328,
+        "source": "More Cavern Enemies",
+        "translation": "Більше ворогів у печерах"
+      },
+      {
+        "id": 14901000000000000,
+        "source": "Gain Damage on Door Opened",
+        "translation": "Шкода за відчинені двері"
+      },
+      {
+        "id": 14901000000000005,
+        "source": "Adrenaline Attack Speed",
+        "translation": "Швидкість атаки від адреналіну"
+      },
+      {
+        "id": 14901000000000006,
+        "source": "Adrenaline on New Floor",
+        "translation": "Адреналін на новому поверсі"
+      },
+      {
+        "id": 14901000000000007,
+        "source": "Adrenaline Movement Speed",
+        "translation": "Швидкість руху від адреналіну"
+      },
+      {
+        "id": 14901000000000008,
+        "source": "Adrenaline Attack Range",
+        "translation": "Дальність атаки від адреналіну"
+      },
+      {
+        "id": 14901000000000009,
+        "source": "Adrenaline Duration",
+        "translation": "Тривалість адреналіну"
+      },
+      {
+        "id": 14901000000000011,
+        "source": "Adrenaline on Bag Pickup",
+        "translation": "Адреналін за мішечок"
+      },
+      {
+        "id": 14901000000000012,
+        "source": "Adrenaline on Door Opened",
+        "translation": "Адреналін за відчинені двері"
+      },
+      {
+        "id": 14901000000000014,
+        "source": "Adrenaline on Rolling Pin Use",
+        "translation": "Адреналін за використання Качалки"
+      },
+      {
+        "id": 15982786756808704,
+        "source": "More Health",
+        "translation": "Більше здоров'я"
+      },
+      {
+        "id": 16010000000000000,
+        "source": "Seasoning Speed",
+        "translation": "Швидкість приправляння"
+      },
+      {
+        "id": 16010000000000001,
+        "source": "Extra Seasoning Chance",
+        "translation": "Шанс додаткової приправи"
+      },
+      {
+        "id": 16010000000000004,
+        "source": "Seasoning Station",
+        "translation": "Станція приправ"
+      },
+      {
+        "id": 16277290562949120,
+        "source": "Gain Damage On Kill Combo",
+        "translation": "Шкода за серію вбивств"
+      },
+      {
+        "id": 17012000000000000,
+        "source": "Critical Chance",
+        "translation": "Шанс криту"
+      },
+      {
+        "id": 17012000000000001,
+        "source": "Critical Damage",
+        "translation": "Критична шкода"
+      },
+      {
+        "id": 19503603511791616,
+        "source": "Spinning Spatulas",
+        "translation": "Обертові лопатки"
+      },
+      {
+        "id": 19509232599109632,
+        "source": "Spatulas Damage Multiplier",
+        "translation": "Множник шкоди Лопаток"
+      },
+      {
+        "id": 27175651994308608,
+        "source": "Adrenaline on Chest Break",
+        "translation": "Адреналін за розбиття скрині"
+      },
+      {
+        "id": 19509421942575104,
+        "source": "Spatulas Start Size",
+        "translation": "Початковий розмір Лопаток"
+      },
+      {
+        "id": 19509506197753856,
+        "source": "Extend Spatulas Duration On Kill",
+        "translation": "Подовжити Лопатки за вбивство"
+      },
+      {
+        "id": 23003000000000000,
+        "source": "Wind Vacuum",
+        "translation": "Вітровий вакуум"
+      },
+      {
+        "id": 19536894365339648,
+        "source": "Purple Lightning Chance",
+        "translation": "Шанс фіолетової блискавки"
+      },
+      {
+        "id": 19537090348388352,
+        "source": "Purple Lightning Damage",
+        "translation": "Шкода фіолетової блискавки"
+      },
+      {
+        "id": 19537231918731264,
+        "source": "Purple Lightning Extra Arcs",
+        "translation": "Додаткові дуги фіолетової блискавки"
+      },
+      {
+        "id": 19659132871708672,
+        "source": "Cooking Pot Automation Speed",
+        "translation": "Швидкість автоматизації казана"
+      },
+      {
+        "id": 19659397662314496,
+        "source": "Seasoner Automation Speed",
+        "translation": "Швидкість автоматизації приправ"
+      },
+      {
+        "id": 21423334237999104,
+        "source": "Accelerating Bounce",
+        "translation": "Прискорений відскок"
+      },
+      {
+        "id": 25001000000000000,
+        "source": "Treasure Chests",
+        "translation": "Скрині зі скарбами"
+      },
+      {
+        "id": 25001000000000001,
+        "source": "Seasoner Automation",
+        "translation": "Автоматизація приправ"
+      },
+      {
+        "id": 25001000000000002,
+        "source": "Cooking Pot Automation",
+        "translation": "Автоматизація казана"
+      },
+      {
+        "id": 26001000000000000,
+        "source": "Spice Bag Knife Burst",
+        "translation": "Вибух ножів із мішечка"
+      },
+      {
+        "id": 26001000000000001,
+        "source": "Critical Burst",
+        "translation": "Критичний вибух"
+      },
+      {
+        "id": 30001000000000000,
+        "source": "Rolling Pin Bag Recharge",
+        "translation": "Перезарядка Качалки мішечком"
+      },
+      {
+        "id": 30001000000000001,
+        "source": "Spinning Spatulas Bag Recharge",
+        "translation": "Перезарядка Лопаток мішечком"
+      },
+      {
+        "id": 27226288715714560,
+        "source": "Enlarge Spatulas On Kill",
+        "translation": "Збільшення Лопаток за вбивство"
+      },
+      {
+        "id": 27226412024057856,
+        "source": "Speedy Spatulas",
+        "translation": "Швидкі Лопатки"
+      },
+      {
+        "id": 29334662752227328,
+        "source": "More Ingredient Drops Per Floor",
+        "translation": "Більше інгредієнтів за поверх"
+      },
+      {
+        "id": 29334662764810240,
+        "source": "More Gem Drops",
+        "translation": "Більше самоцвітів"
+      }
+    ]
+  },
+  {
+    "name": "Skill Tree_en",
+    "path_id": 1801948966819752829,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 8977711104,
+        "source": "Max Level",
+        "translation": "Макс. рівень"
+      }
+    ]
+  },
+  {
+    "name": "Tasks_en",
+    "path_id": -5844022589146652863,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 390960851697664,
+        "source": "Tasks",
+        "translation": "Завдання"
+      },
+      {
+        "id": 391029801861120,
+        "source": "You have a new task!",
+        "translation": "У вас нове завдання!"
+      },
+      {
+        "id": 395403907284992,
+        "source": "Task completed",
+        "translation": "Завдання виконано"
+      },
+      {
+        "id": 681917170040832,
+        "source": "Reward:",
+        "translation": "Нагорода:"
+      },
+      {
+        "id": 688959796527104,
+        "source": "New Recipe",
+        "translation": "Новий рецепт"
+      },
+      {
+        "id": 23000000000000000,
+        "source": "Kill {value} enemies",
+        "translation": "Убийте {value} ворогів"
+      },
+      {
+        "id": 23000000000000001,
+        "source": "Kill {value} {enemyName}",
+        "translation": "Убийте {value} {enemyName}"
+      },
+      {
+        "id": 23000000000000002,
+        "source": "Cook {value} dishes",
+        "translation": "Приготуйте {value} страв"
+      },
+      {
+        "id": 23000000000000003,
+        "source": "Cook {value} {recipeName}",
+        "translation": "Приготуйте {value} {recipeName}"
+      },
+      {
+        "id": 23000000000000005,
+        "source": "Gather {value} {resourceName}",
+        "translation": "Зберіть {value} {resourceName}"
+      },
+      {
+        "id": 23000000000000006,
+        "source": "Earn {value} gold from sales",
+        "translation": "Заробіть {value} золота з продажів"
+      },
+      {
+        "id": 23000000000000007,
+        "source": "Purchase {value} skills",
+        "translation": "Придбайте {value} навичок"
+      },
+      {
+        "id": 23000000000000008,
+        "source": "Kill {value} enemies in the {biomeName}",
+        "translation": "Убийте {value} ворогів у біомі {biomeName}"
+      },
+      {
+        "id": 23000000000000009,
+        "source": "Cook {value} dishes from the {biomeName}",
+        "translation": "Приготуйте {value} страв із біому {biomeName}"
+      },
+      {
+        "id": 23000000000000010,
+        "source": "Gather {value} ingredients in the {biomeName}",
+        "translation": "Зберіть {value} інгредієнтів у біомі {biomeName}"
+      }
+    ]
+  },
+  {
+    "name": "Tutorials_en",
+    "path_id": 4007510088656240491,
+    "locale": "en",
+    "entries": [
+      {
+        "id": 16128802816,
+        "source": "Use WASD to move around.\nUse the cursor to aim your attack cone.\nYou automatically attack enemies inside your cone.",
+        "translation": "Використовуйте WASD для руху.\nНаводьте конус атаки курсором.\nВи автоматично атакуєте ворогів усередині конуса."
+      },
+      {
+        "id": 151755816960,
+        "source": "Welcome to the Kitchen!\nPut ingredients in the pot to cook, then take the finished dishes to the shop and sell them.",
+        "translation": "Ласкаво просимо на кухню!\nКладіть інгредієнти в казан, щоб готувати, а потім несіть готові страви до крамниці й продавайте їх."
+      }
+    ]
+  }
+]
